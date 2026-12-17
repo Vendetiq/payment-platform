@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: payment-platform
+  datasource:
+    url: jdbc:postgresql://localhost:5432/payment_db
+    username: pay_user
+    password: pay_password
+    hikari:
+      maximum-pool-size: 10
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+
+provider:
+  latency-ms: 200
