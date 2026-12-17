@@ -12,7 +12,7 @@ export default function () {
     merchantId: 'm-1',
     amountMinor: 100,
     currency: 'UAH',
-    cardToken: 'tok_slow',
+    cardToken: `tok_slow_${__VU}_${__ITER}`,
   });
 
   const params = {

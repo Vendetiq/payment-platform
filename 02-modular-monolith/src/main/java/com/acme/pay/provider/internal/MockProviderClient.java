@@ -24,7 +24,7 @@ class MockProviderClient implements ProviderApi {
         return switch (cardToken) {
             case "tok_ok" -> AuthorizationResult.success("psp_" + UUID.randomUUID());
             case "tok_decline" -> AuthorizationResult.declined();
-            case "tok_slow" -> {
+            case String s when s.startsWith("tok_slow") -> {
                 try {
                     Thread.sleep(latencyMs);
                 } catch (InterruptedException e) {
