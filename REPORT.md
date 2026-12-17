@@ -39,3 +39,23 @@ src/main/java/com/acme/pay/repository/LedgerEntryRepository.java|  3 ++-
 src/main/java/com/acme/pay/service/LedgerService.java           | 11 ++++++-----
 src/main/resources/db/migration/V1__init.sql                    |  2 +-
 5 files changed, 17 insertions(+), 13 deletions(-)
+
+## Додаток: скріншоти
+
+### 1 screenshot
+![1 screenshot](docs/screenshots/1%20screenshot.png)
+
+### A2_dependency_matrix.png
+![A2_dependency_matrix.png](docs/screenshots/A2_dependency_matrix.png.png)
+
+### B6_boundary_violation.png
+![B6_boundary_violation.png](docs/screenshots/B6_boundary_violation.png.png)
+
+### B7_modular_tests
+![B7_modular_tests](docs/screenshots/B7_modular_tests.png)
+
+### C1_diff_modular.png
+![C1_diff_modular.png](docs/screenshots/C1_diff_modular.png.png)
+
+### C1_k6_modular.png
+![C1_k6_modular.png](docs/screenshots/C1_k6_modular.png.png)
